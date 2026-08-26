@@ -1,0 +1,17 @@
+# Environment variables / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated outputs (optional — depends if you want to version these)
+*.csv
+p34_compliance_report.csv
+
+# OS clutter
+.DS_Store
+Thumbs.db
